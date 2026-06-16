@@ -15,6 +15,10 @@
     "extension"
   ],
   "repository": "https://github.com/phuctm97/remark-parse-frontmatter",
+  "homepage": "https://github.com/phuctm97/remark-parse-frontmatter#readme",
+  "bugs": {
+    "url": "https://github.com/phuctm97/remark-parse-frontmatter/issues"
+  },
   "author": {
     "name": "Minh-Phuc Tran",
     "email": "me@phuctm97.com",
